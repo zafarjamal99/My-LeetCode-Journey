@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0853-car-fleet) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0074-search-a-2d-matrix](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0141-linked-list-cycle](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
 | [0567-permutation-in-string](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0567-permutation-in-string) |
 ## Greedy
 |  |
@@ -183,4 +186,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/zafarjamal99/My-LeetCode-Journey/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
